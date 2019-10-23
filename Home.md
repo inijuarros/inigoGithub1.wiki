@@ -20,7 +20,10 @@ antes del merge para añadir los elementos
 ver estado de archivos
 
 ## git [reset](https://stackoverflow.com/questions/3528245/whats-the-difference-between-git-reset-mixed-soft-and-hard).
-* hard:lo borra del todo.
 
-* soft:lo borra pero sigue en el index.
+* --soft: uncommit changes, changes are left staged (index).
+
+* --mixed (default): uncommit + unstage changes, changes are left in working tree.
+
+* --hard: uncommit + unstage + delete changes, nothing left.
 
