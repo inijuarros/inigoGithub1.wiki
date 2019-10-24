@@ -27,3 +27,8 @@ ver estado de archivos
 
 * --hard: uncommit + unstage + delete changes, nothing left.
 
+## modo editar cuando hay conflicto
+cambiar archivo, hcer add, acer commit, pull
+
+## git restore .txt
+recupera archivo borrado (git checkout-- ves lo borrado)(usar --staged si se borra desde git)
