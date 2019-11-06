@@ -35,3 +35,4 @@ recupera archivo borrado (git checkout-- ves lo borrado)(usar --staged si se bor
 
 ##remote add
 https://stackoverflow.com/questions/42830557/git-remote-add-origin-vs-remote-set-url-origin/42830632
+https://git-scm.com/book/es/v1/Ramificaciones-en-Git-Procedimientos-b%C3%A1sicos-para-ramificar-y-fusionar
