@@ -33,6 +33,6 @@ cambiar archivo, hacer add, hacer commit, pull
 ## git restore .txt
 recupera archivo borrado (git checkout-- ves lo borrado)(usar --staged si se borra desde git)
 
-##remote add
+## remote add
 https://stackoverflow.com/questions/42830557/git-remote-add-origin-vs-remote-set-url-origin/42830632
 https://git-scm.com/book/es/v1/Ramificaciones-en-Git-Procedimientos-b%C3%A1sicos-para-ramificar-y-fusionar
